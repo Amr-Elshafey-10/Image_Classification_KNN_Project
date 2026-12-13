@@ -1,0 +1,21 @@
+Accuracy (%) for different K - WITH Histogram Equalization
+K   Euclidean         Manhattan         Minkowski (p=3)   
+----------------------------------------------------------
+1   29.17             41.67             33.33             
+3   33.33             50.00             20.83             
+5   33.33             54.17             29.17             
+7   25.00             41.67             33.33             
+9   25.00             50.00             33.33             
+11  33.33             45.83             37.50             
+
+Best: K = 5, Distance = Manhattan, Accuracy = 54.17%
+
+With vs Without Histogram Equalization (Manhattan)
+K   With HE (%)     Without HE (%)  
+------------------------------------
+1   41.67           50.00           
+3   50.00           45.83           
+5   54.17           37.50           
+7   41.67           37.50           
+9   50.00           37.50           
+11  45.83           41.67           
